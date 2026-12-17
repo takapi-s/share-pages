@@ -6,7 +6,7 @@ Markdown / HTML を短期間だけ共有するための、Node.js ローカル�
 
 ## 技術選定
 
-JavaScript でローカルの Node.js 版と公開用の Cloudflare Workers 版を実装しています。保存先はそれぞれ JSON ファイルと R2 で、共有操作は MCP からも呼び出せます。
+AI が生成した資料を、Google Drive に一時ファイルを増やさずにリンクで共有するためのツールです。JavaScript でローカルの Node.js 版と公開用の Cloudflare Workers 版を実装しています。保存先はそれぞれ JSON ファイルと R2 で、共有操作は MCP からも呼び出せます。
 
 [仕組み・代替案・依存関係](docs/tech-stack.md)
 
