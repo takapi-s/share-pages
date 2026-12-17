@@ -4,6 +4,12 @@ Markdown / HTML を短期間だけ共有するための、Node.js ローカル�
 
 初期アイデアは [TOKIUM Tech Blog の記事](https://zenn.dev/tokium_dev/articles/tokium-share-pages) に着想を得ています。
 
+## 技術選定
+
+JavaScript でローカルの Node.js 版と公開用の Cloudflare Workers 版を実装しています。保存先はそれぞれ JSON ファイルと R2 で、共有操作は MCP からも呼び出せます。
+
+[仕組み・代替案・依存関係](docs/tech-stack.md)
+
 ## Features
 
 - Markdown / HTML のアップロード
